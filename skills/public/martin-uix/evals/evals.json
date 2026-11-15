@@ -1,0 +1,13 @@
+{
+  "queries": [
+    {"query": "bitte professioneller gestalten, make it high quality, best to learn", "should_trigger": true},
+    {"query": "build me a study guide page for the Nebius certification with a quiz", "should_trigger": true},
+    {"query": "make this HTML report look less AI-generated and more polished", "should_trigger": true},
+    {"query": "create a one-pager explainer about our RAG pipeline as a local HTML file", "should_trigger": true},
+    {"query": "redesign the dashboard html in this folder, it looks generic", "should_trigger": true},
+    {"query": "write the newsletter HTML for CleverReach", "should_trigger": false},
+    {"query": "add a bar chart of monthly signups to the notebook", "should_trigger": false},
+    {"query": "fix the failing pytest in the API module", "should_trigger": false},
+    {"query": "add a settings screen to our Next.js app using the existing shadcn components", "should_trigger": false}
+  ]
+}

@@ -76,6 +76,8 @@ A post is only a candidate when all of these are true. Check them before the dat
 
 Anything unresolved keeps the post in the queue. It does not get a date "provisionally".
 
+**Every slot also gets a review time.** Nothing goes out without a human review: read the text aloud, check images and alt text, names and @-mentions, the links in the first comment, and the opening line. Plan the review in the evening work block the night before, or at least 45 minutes before the slot. Write both times into the row and the day's note. If the review finds something that can't be fixed before the slot, the post moves to a later window that day or to its next slot. It does not go out unreviewed.
+
 ## Assigning At The Eve, Not In Advance
 
 Set a fixed hand-off time the evening before publication (20:00 works). At that moment, the top ready item takes the next slot.
@@ -83,6 +85,16 @@ Set a fixed hand-off time the evening before publication (20:00 works). At that 
 Two failures become impossible: a post cannot be "late" before it exists, and a finished post cannot sit unpublished because the calendar already promised the day to something else.
 
 A missed hand-off is the warning, not the lost slot — decide that same evening: finish it, or move it deliberately. Never improvise the next morning.
+
+## When "Not Posted Yet" Comes In On The Day
+
+A slot is not posted until there is a live URL. Never assume it went out. When the person says on the day that a post hasn't gone out yet:
+
+- **Resolve conditional times first.** Take "08:30 if queued the night before, else 12:15": if the morning passed without the queue, today's fallback time is the slot. Don't push the post to tomorrow while today's fallback is still open.
+- **Change only the rows that are affected.** Other channels keep their slots. A page post at 12:00 and a personal post at 12:15 on the same day is fine.
+- **Record the miss in the row** (the time, and who reported it). Add a short dated note at the top of the current plan section, then rebuild the plan view.
+- **Keep a review block before the new time.** A slot that moves to later the same day still needs its review first (for example, review 11:15–11:45 for a 12:00 slot).
+- **Name the next fallback now**, with its own condition, so a second miss doesn't need another round of planning.
 
 ## When A Post Should Not Be Published
 

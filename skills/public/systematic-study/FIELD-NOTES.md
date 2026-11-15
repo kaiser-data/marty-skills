@@ -170,3 +170,7 @@ is a label bundling family, size, recipe and serving, so the licensed sentence w
 not sort the models", never a cause. An external adversarial review (second model) caught 2-5 before the paper did.
 Third entry in favour of "declare rules before the data can argue" (with 2026-08-28 metric pre-declared and
 2026-10-01 stage-1 sample declared before freezing) -> body edited.
+
+- 2026-11-13 HELPED — Deeds, Not Words follow-up planning: the inventory flagged "trained monitors" as a factor with one realized family (only the 340M judge plus bag-of-words) and the evidence factor (with/without tool outputs) crossed with the label criterion (attempt/completion) as a 2×2 that can be scored mostly from existing results.
+
+- 2026-11-15 HELPED — Inherited Overconfidence, distillation-ladder arm: the inventory showed "bigger teacher" was a composite of size, accuracy, answer style and serving. Split by a within-family ladder (Qwen3 8B/30B/235B) x two students (accuracy differences -14..+25, incl. zero) and by label sets on byte-identical answers; the retention rule (unparsed, >15 words) is applied before the label sets so all sets of a teacher share one id set. Gap it did not cover: whether the experiment was worth running (outcome near-guaranteed by label copying) -> new skill meaningful-experiment-design.

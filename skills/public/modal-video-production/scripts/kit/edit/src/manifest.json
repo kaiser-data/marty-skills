@@ -1,0 +1,159 @@
+{
+ "voice": "voxcpm",
+ "lines": {
+  "01-hook": {
+   "file": "vo/01-hook.wav",
+   "dur": 3.231,
+   "text": "You have starred thousands of repositories. And then you forgot them."
+  },
+  "02-pile": {
+   "file": "vo/02-pile.wav",
+   "dur": 3.312,
+   "text": "A thousand stars is not a library. It is a pile."
+  },
+  "03-map": {
+   "file": "vo/03-map.wav",
+   "dur": 9.693,
+   "text": "GitHub Astrolab turns your stars into a map. Twenty-four hundred repos, eight thousand connections, thirty-nine communities, laid out before the page even loads."
+  },
+  "04-risk": {
+   "file": "vo/04-risk.wav",
+   "dur": 5.802,
+   "text": "Every repo gets a health score and a lifecycle stage, so you see what is quietly dying before you depend on it."
+  },
+  "05-reports": {
+   "file": "vo/05-reports.wav",
+   "dur": 5.429,
+   "text": "Twenty-nine landscape reports answer the question that matters: which tool should I use for this?"
+  },
+  "06-ask": {
+   "file": "vo/06-ask.wav",
+   "dur": 5.099,
+   "text": "Or just ask, in plain language. The answers are grounded in the graph of your own stars."
+  },
+  "07-meta": {
+   "file": "vo/07-meta.wav",
+   "dur": 13.09,
+   "text": "So I used it to plan this film. Its reports and health scores picked Playwright to record the app, Wan to paint the sky, VoxCPM for this voice, and Remotion to cut it together. Every tool here came out of my own stars."
+  },
+  "08-cta": {
+   "file": "vo/08-cta.wav",
+   "dur": 6.749,
+   "text": "GitHub Astrolab. Your stars, turned into a decision tool. Free, and no sign-up."
+  }
+ },
+ "clips": {
+  "map": {
+   "file": "clips/map.mp4",
+   "dur": 163.0
+  },
+  "risk": {
+   "file": "clips/risk.mp4",
+   "dur": 16.47
+  },
+  "reports": {
+   "file": "clips/reports.mp4",
+   "dur": 32.63
+  },
+  "ask": {
+   "file": "clips/ask.mp4",
+   "dur": 15.73
+  }
+ },
+ "broll": {
+  "s1-sky": {
+   "file": "broll/s1-sky.mp4",
+   "dur": 4.95,
+   "placeholder": false
+  },
+  "s2-astrolabe": {
+   "file": "broll/s2-astrolabe.mp4",
+   "dur": 5.0,
+   "placeholder": true
+  },
+  "s3-galaxy": {
+   "file": "broll/s3-galaxy.mp4",
+   "dur": 5.0,
+   "placeholder": true
+  },
+  "s4-align": {
+   "file": "broll/s4-align.mp4",
+   "dur": 5.0,
+   "placeholder": true
+  }
+ },
+ "cuts": {
+  "map": {
+   "start": 12.0,
+   "rate": 4.0,
+   "zoom": [
+    1.05,
+    1.18
+   ],
+   "origin": "38% 55%"
+  },
+  "risk": {
+   "start": 2.2,
+   "rate": 1.6,
+   "zoom": [
+    1.0,
+    1.35
+   ],
+   "origin": "20% 85%"
+  },
+  "reports": {
+   "start": 2.2,
+   "rate": 2.2,
+   "zoom": [
+    1.0,
+    1.3
+   ],
+   "origin": "10% 60%"
+  },
+  "ask": {
+   "start": 3.5,
+   "rate": 1.6,
+   "zoom": [
+    1.2,
+    1.5
+   ],
+   "origin": "0% 100%"
+  }
+ },
+ "tools": [
+  {
+   "repo": "microsoft/playwright",
+   "role": "records the app",
+   "stage": "Classic",
+   "health": 85,
+   "license": "Apache-2.0",
+   "stars": 98541
+  },
+  {
+   "repo": "Wan-Video/Wan2.2",
+   "role": "paints the sky",
+   "stage": "Declining",
+   "health": 36,
+   "license": "Apache-2.0",
+   "stars": 18187
+  },
+  {
+   "repo": "OpenBMB/VoxCPM",
+   "role": "the narration",
+   "stage": "Mature",
+   "health": 61,
+   "license": "Apache-2.0",
+   "stars": 40642
+  },
+  {
+   "repo": "remotion-dev/remotion",
+   "role": "the edit",
+   "stage": "Classic",
+   "health": 80,
+   "license": "custom",
+   "stars": 67662
+  }
+ ],
+ "music": null,
+ "disclosure": "Narration: AI-generated voice (VoxCPM2). Sky and astrolabe shots: AI-generated (Wan2.2). App footage: real screen recording."
+}

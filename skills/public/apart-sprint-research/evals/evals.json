@@ -1,0 +1,16 @@
+{
+  "skill_name": "apart-sprint-research",
+  "should_trigger": [
+    "The Swarm Alignment hackathon starts Friday, help me pick a project idea that could win",
+    "Here are my three ideas for the Apart sprint, which one is most likely to place?",
+    "Polish my Apart sprint paper before the deadline tonight",
+    "I got judge reviews from the Apart sprint, what placing can I expect?",
+    "How do I scope a 48-hour AI safety research sprint project with an agent swarm?"
+  ],
+  "should_not_trigger": [
+    "Write a LinkedIn post announcing our hackathon meetup",
+    "Fill in the grantmaking.ai funding form for my project",
+    "Run a hyperparameter sweep on Modal for my model",
+    "Review this pull request for bugs"
+  ]
+}
