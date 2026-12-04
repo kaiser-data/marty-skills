@@ -9,7 +9,7 @@ metadata:
 
 # Kitsune improve — turn a raw MCP server into a reliable one
 
-The long tail of 130k MCP servers is exactly where tool definitions are worst:
+The long tail of community MCP servers is exactly where tool definitions are worst:
 missing descriptions, schemas with no `required` array, cryptic parameter
 names, tools that collide with each other. An agent handed that surface makes
 wrong calls. This skill fixes the *usage*, not by bloating Kitsune with an
