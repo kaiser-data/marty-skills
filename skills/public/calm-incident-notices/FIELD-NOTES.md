@@ -1,0 +1,4 @@
+## 2026-10-27 · District 95 website hack notice · WRONG
+Trigger: newsletter about a hacked website with a fake "I'm not a robot" check (ClickFix style).
+Outcome: the skill pushed toward a minimal version (vague "certain keys", no effect described, no urgent steps, all details only in 1:1 replies). The District Director sent an explicit two-tier version instead: exact keys, "could install harmful software", "if you only visited: very likely nothing to worry about", then "⚠️ If you pressed those keys, please act quickly" with 3 steps. Team rationale: the affected react fast, the rest know they can calm down.
+Gap: the skill treated all specificity and urgency as alarming. Fixed: the core move is now split readers → reassurance first → urgency tied to a condition; the reader's own actions are public, internals stay private. Also caught: the contact address in the preview didn't exist yet, so rule 8 is now a blocker.

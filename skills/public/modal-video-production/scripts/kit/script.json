@@ -1,0 +1,41 @@
+{
+  "title": "GitHub Astrolab \u2014 promo",
+  "voice_style_voxcpm": "(A warm, calm male documentary narrator, unhurried, cinematic)",
+  "lines": [
+    {
+      "id": "01-hook",
+      "text": "Forty-three million stars. Proof of what developers trust."
+    },
+    {
+      "id": "02-pile",
+      "text": "So why build from nothing, when the brightest work already exists?"
+    },
+    {
+      "id": "03-map",
+      "text": "Astrolab turns twenty-four hundred hand-picked repos into a sky you can read: thirty-nine constellations of solved problems."
+    },
+    {
+      "id": "04-risk",
+      "text": "It shows what still burns bright and what is fading, so you build on work that lasts."
+    },
+    {
+      "id": "05-reports",
+      "text": "Twenty-nine landscape reports weigh the best, the best maintained, and the biggest communities, and tell you which one to reach for."
+    },
+    {
+      "id": "06-ask",
+      "text": "Ask in your own words, or let your agents read it, and a thousand stars become wisdom."
+    },
+    {
+      "id": "07-meta",
+      "text": "This film was built the same way. Every tool in it came from these stars."
+    },
+    {
+      "id": "08-cta",
+      "text": "GitHub Astrolab. Don't rebuild what already shines. Build on it."
+    }
+  ],
+  "voice_style_soft": "(softly, a hushed storyteller under a night sky, full of quiet wonder and curiosity, slow, intimate, never loud)",
+  "reference_line": "01-hook",
+  "reference_text": "You have starred thousands of repositories. And then you forgot them."
+}

@@ -1,6 +1,6 @@
 ---
 name: kitsune-gateway
-description: Mount any of 130,000+ MCP servers on demand through the Kitsune MCP hub instead of keeping heavy servers always-on. Use when a task needs an MCP server that is not loaded in the session (browser automation, Notion, GitHub, time, weather, any registry server), when an unfamiliar API surface makes CLI guessing risky, when iterating on a local MCP with connect/reload, or when deciding between always-on MCP, CLI fallback, and on-demand mounting. Requires the kitsune MCP server in the session.
+description: Mount MCP servers from six registries on demand through the Kitsune MCP hub instead of keeping heavy servers always-on. Use when a task needs an MCP server that is not loaded in the session (browser automation, Notion, GitHub, time, weather, any registry server), when an unfamiliar API surface makes CLI guessing risky, when iterating on a local MCP with connect/reload, or when deciding between always-on MCP, CLI fallback, and on-demand mounting. Requires the kitsune MCP server in the session.
 license: MIT
 metadata:
   author: kaiser-data

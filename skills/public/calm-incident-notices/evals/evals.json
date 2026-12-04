@@ -1,0 +1,36 @@
+{
+  "queries": [
+    {
+      "query": "Our club website got hacked, please write a newsletter to the members but don't make them panic",
+      "should_trigger": true
+    },
+    {
+      "query": "Check this draft email about the data breach, I think it sounds too scary",
+      "should_trigger": true
+    },
+    {
+      "query": "write a WhatsApp message to warn the group that someone's account was compromised and sent phishing links",
+      "should_trigger": true
+    },
+    {
+      "query": "Bitte eine ruhige Mitteilung an die Mitglieder schreiben, dass unsere Website nach einem Sicherheitsvorfall offline ist",
+      "should_trigger": true
+    },
+    {
+      "query": "Find the backdoor in this WordPress functions.php and tell me how the attacker got in",
+      "should_trigger": false
+    },
+    {
+      "query": "Fill in the GDPR breach notification form for the data protection authority",
+      "should_trigger": false
+    },
+    {
+      "query": "Write an announcement post for our next club evening with two speakers",
+      "should_trigger": false
+    },
+    {
+      "query": "Draft a status page update for a planned database maintenance window",
+      "should_trigger": false
+    }
+  ]
+}

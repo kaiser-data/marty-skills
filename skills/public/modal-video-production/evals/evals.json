@@ -1,0 +1,13 @@
+{
+  "queries": [
+    {"query": "please create an astounding video for the product with a good voiceover", "should_trigger": true},
+    {"query": "make a 60 second LinkedIn video for my new article about provenance in data pipelines", "should_trigger": true},
+    {"query": "I need a demo video for the mloda challenge submission", "should_trigger": true},
+    {"query": "render some b-roll with Wan on Modal and cut it together with a narration", "should_trigger": true},
+    {"query": "can we do a Seedance / ElevenLabs style promo but with open models", "should_trigger": true},
+    {"query": "transcribe this meeting recording and summarise it", "should_trigger": false},
+    {"query": "fine-tune a model on Modal across a learning-rate grid", "should_trigger": false},
+    {"query": "write the LinkedIn post text announcing the meetup", "should_trigger": false},
+    {"query": "make a slide deck for the product pitch", "should_trigger": false}
+  ]
+}
